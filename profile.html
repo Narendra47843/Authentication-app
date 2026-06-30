@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Profile</title>
+
+    <link rel="stylesheet" href="profile.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <h2>Edit Profile</h2>
+
+        <a href="dashboard.html" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+    </header>
+
+
+
+    <!-- ================= PROFILE FORM ================= -->
+
+    <section class="profile-section">
+
+        <div class="profile-card">
+
+            <h2>Personal Information</h2>
+
+            <form id="profileForm">
+
+                <!-- Profile Photo -->
+
+                <div class="input-box">
+
+                    <label>Profile Photo</label>
+
+                    <input type="file" id="photo">
+
+                </div>
+
+                <!-- Full Name -->
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input type="text" id="name" placeholder="Enter Full Name">
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email" id="email" placeholder="Enter Email">
+
+                </div>
+
+                <!-- Phone -->
+
+                <div class="input-box">
+
+                    <label>Phone</label>
+
+                    <input type="text" id="phone" placeholder="Enter Phone Number">
+
+                </div>
+
+                <!-- Location -->
+
+                <div class="input-box">
+
+                    <label>Location</label>
+
+                    <input type="text" id="location" placeholder="City, State">
+
+                </div>
+
+                <!-- Bio -->
+
+                <div class="input-box">
+
+                    <label>Bio</label>
+
+                    <textarea id="bio" rows="5" placeholder="Write Something About Yourself"></textarea>
+
+                </div>
+                <!-- ================= SKILLS ================= -->
+
+                <div class="input-box">
+
+                    <label>Skills</label>
+
+                    <input type="text" id="skills" placeholder="HTML, CSS, JavaScript, Java">
+
+                </div>
+
+
+
+                <!-- ================= GITHUB ================= -->
+
+                <div class="input-box">
+
+                    <label>GitHub URL</label>
+
+                    <input type="url" id="github" placeholder="https://github.com/username">
+
+                </div>
+
+
+
+                <!-- ================= LINKEDIN ================= -->
+
+                <div class="input-box">
+
+                    <label>LinkedIn URL</label>
+
+                    <input type="url" id="linkedin" placeholder="https://linkedin.com/in/username">
+
+                </div>
+
+
+
+                <!-- ================= PORTFOLIO ================= -->
+
+                <div class="input-box">
+
+                    <label>Portfolio Website</label>
+
+                    <input type="url" id="portfolio" placeholder="https://yourwebsite.com">
+
+                </div>
+
+
+
+                <!-- ================= RESUME ================= -->
+
+                <div class="input-box">
+
+                    <label>Resume (PDF)</label>
+
+                    <input type="file" id="resume" accept=".pdf">
+
+                </div>
+
+
+
+                <!-- ================= PROJECT 1 ================= -->
+
+                <div class="input-box">
+
+                    <label>Project 1 Name</label>
+
+                    <input type="text" id="project1" placeholder="Portfolio Website">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Project 1 Description</label>
+
+                    <textarea id="projectDesc1" rows="3" placeholder="Project Description"></textarea>
+
+                </div>
+
+
+
+                <!-- ================= PROJECT 2 ================= -->
+
+                <div class="input-box">
+
+                    <label>Project 2 Name</label>
+
+                    <input type="text" id="project2" placeholder="Modern Login System">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Project 2 Description</label>
+
+                    <textarea id="projectDesc2" rows="3" placeholder="Project Description"></textarea>
+
+                </div>
+
+
+
+                <!-- ================= PROJECT 3 ================= -->
+
+                <div class="input-box">
+
+                    <label>Project 3 Name</label>
+
+                    <input type="text" id="project3" placeholder="Dashboard UI">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Project 3 Description</label>
+
+                    <textarea id="projectDesc3" rows="3" placeholder="Project Description"></textarea>
+
+                </div>
+
+
+
+                <!-- ================= BUTTON ================= -->
+
+                <button type="submit" class="save-btn">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Save Profile
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="profile.js"></script>
+
+</body>
+
+</html>
